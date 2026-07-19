@@ -1,0 +1,15 @@
+<!-- managed-by:sync-user-guide-wiki source:_Sidebar -->
+
+**[Member & Guest Guide](Home)**
+
+1. [Joining the club](Joining-the-club)
+2. [Booking a stay](Booking-a-stay)
+3. [Paying for your stay](Paying-for-your-stay)
+4. [Managing your family & household](Managing-your-family-and-household)
+5. [Managing your account](Managing-your-account)
+6. [The waitlist & offers](The-waitlist-and-offers)
+7. [Changing or cancelling a booking](Changing-or-cancelling-a-booking)
+
+---
+
+[Full documentation hub →](https://github.com/thatskiff33/AlpineClubBookingsNZ/blob/main/docs/README.md)
