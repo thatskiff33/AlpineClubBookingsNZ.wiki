@@ -9,6 +9,7 @@
 5. [Managing your account](Managing-your-account)
 6. [The waitlist & offers](The-waitlist-and-offers)
 7. [Changing or cancelling a booking](Changing-or-cancelling-a-booking)
+8. [Being added to a booking by another member](Being-added-to-a-booking-by-another-member)
 
 ---
 
