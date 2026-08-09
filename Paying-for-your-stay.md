@@ -138,7 +138,7 @@ The booking side of this split is described in
 
 All amounts are shown in dollars, formatted from the integer cents the club
 stores. Settlement rules are in
-[`DOMAIN_INVARIANTS.md`](https://github.com/thatskiff33/AlpineClubBookingsNZ/blob/main/docs/DOMAIN_INVARIANTS.md#payment-and-settlement).
+[`payment-and-settlement.md`](https://github.com/thatskiff33/AlpineClubBookingsNZ/blob/main/docs/invariants/payment-and-settlement.md).
 
 ## Troubleshooting
 
@@ -160,6 +160,6 @@ stores. Settlement rules are in
 - Sibling guides: [Booking a stay](Booking-a-stay),
   [Changing or cancelling a booking](Changing-or-cancelling-a-booking).
 - Reference: the [payment lifecycle](https://github.com/thatskiff33/AlpineClubBookingsNZ/blob/main/docs/STATE_MACHINES.md#payment-lifecycle) and
-  [payment & settlement invariants](https://github.com/thatskiff33/AlpineClubBookingsNZ/blob/main/docs/DOMAIN_INVARIANTS.md#payment-and-settlement).
+  [payment & settlement invariants](https://github.com/thatskiff33/AlpineClubBookingsNZ/blob/main/docs/invariants/payment-and-settlement.md).
   Operators use the [Payments](https://github.com/thatskiff33/AlpineClubBookingsNZ/blob/main/docs/guides/payments.md) and
   [Internet Banking](https://github.com/thatskiff33/AlpineClubBookingsNZ/blob/main/docs/guides/internet-banking.md) guides.

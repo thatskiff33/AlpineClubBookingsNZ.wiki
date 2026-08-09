@@ -151,7 +151,7 @@ The **Privacy & Data** section gives you two rights:
   [magic-link](https://github.com/thatskiff33/AlpineClubBookingsNZ/blob/main/docs/STATE_MACHINES.md#magic-link-sign-in-lifecycle), and
   [Google sign-in](https://github.com/thatskiff33/AlpineClubBookingsNZ/blob/main/docs/STATE_MACHINES.md#google-sign-in-lifecycle-profile-initiated-linking)
   lifecycles, and the
-  [membership lifecycle invariants](https://github.com/thatskiff33/AlpineClubBookingsNZ/blob/main/docs/DOMAIN_INVARIANTS.md#membership-lifecycle).
+  [membership lifecycle invariants](https://github.com/thatskiff33/AlpineClubBookingsNZ/blob/main/docs/invariants/membership-lifecycle.md).
   Operators set the password policy with the
   [Login & Security](https://github.com/thatskiff33/AlpineClubBookingsNZ/blob/main/docs/guides/security.md) guide and handle deletion requests
   with the [Deletion Requests](https://github.com/thatskiff33/AlpineClubBookingsNZ/blob/main/docs/guides/deletion-requests.md) guide.
