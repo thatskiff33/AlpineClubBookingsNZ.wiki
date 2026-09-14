@@ -9,8 +9,9 @@
 5. [Managing your account](Managing-your-account)
 6. [The waitlist & offers](The-waitlist-and-offers)
 7. [Changing or cancelling a booking](Changing-or-cancelling-a-booking)
-8. [The message board](The-message-board)
-9. [Being added to a booking by another member](Being-added-to-a-booking-by-another-member)
+8. [Who's at the lodge](Whos-at-the-lodge)
+9. [The message board](The-message-board)
+10. [Being added to a booking by another member](Being-added-to-a-booking-by-another-member)
 
 ---
 
