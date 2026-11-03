@@ -29,6 +29,8 @@ at the end.
 
 ## Step-by-step
 
+![My Bookings showing the stays you can open to request a change or cancellation](https://raw.githubusercontent.com/thatskiff33/AlpineClubBookingsNZ/main/docs/images/public/member-bookings.png)
+
 ### Change a booking
 
 1. Open the booking from **My Bookings** (`/bookings`) and choose to edit it.
