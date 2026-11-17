@@ -116,4 +116,4 @@ Joining fees and how they are charged are the club's decision; see
   the [nomination lifecycle](https://github.com/thatskiff33/AlpineClubBookingsNZ/blob/main/docs/STATE_MACHINES.md#nomination-lifecycle), and the
   [membership lifecycle invariants](https://github.com/thatskiff33/AlpineClubBookingsNZ/blob/main/docs/invariants/membership-lifecycle.md).
   Operators review applications with the
-  [Member Applications](https://github.com/thatskiff33/AlpineClubBookingsNZ/blob/main/docs/guides/member-applications.md) guide.
+  [Applications](https://github.com/thatskiff33/AlpineClubBookingsNZ/blob/main/docs/guides/member-applications.md) guide.
